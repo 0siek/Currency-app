@@ -32,8 +32,7 @@ function App() {
       <div className="app-container">
         <div className="left-side">
           <CurrencyTable base={base} mainRates={mainRates} />
-          <iframe src="https://calendar.google.com/calendar/embed?src=brtfienrouspk908oub28pd4gf0cduej%40import.calendar.google.com&ctz=Europe%2FWarsaw" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
-        </div>
+         </div>
 
         <div className="right-side">
           <CurrencyConverter base={base} />
